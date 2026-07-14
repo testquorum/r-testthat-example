@@ -1,0 +1,10 @@
+Package: greet
+Title: A Simple Greeting Package
+Version: 0.1.0
+Authors@R: person("Test", "Author", email = "test@example.com", role = c("aut", "cre"))
+Description: A minimal R package demonstrating testthat usage.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
